@@ -1,8 +1,4 @@
 ## Italian Numerals Quizzer - a Python tool
 
-Currently supports numbers between 0-20.
+Currently supports numbers between 0-999.
 
-### Planned features:
-- Interactable UI;
-- Customizable input parameters;
-- Mistake review.
